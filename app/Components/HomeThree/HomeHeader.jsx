@@ -490,7 +490,7 @@ export default function HomeHeader() {
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 animate-fadeInUp animation-delay-600">
-            <Link href='/menu' className="group relative px-8 py-4 bg-[linear-gradient(155deg,#ff6b35_0%,#f8ba0e_100%)] text-white font-semibold rounded-md overflow-hidden transition-all duration-300 hover:shadow-2xl hover:shadow-purple-500/25 hover:scale-105">
+            <Link className="group relative px-8 py-4 bg-[linear-gradient(155deg,#ff6b35_0%,#f8ba0e_100%)] text-white font-semibold rounded-md overflow-hidden transition-all duration-300 hover:shadow-2xl hover:shadow-purple-500/25 hover:scale-105">
               <span className="relative z-10">View Menu</span>
             </Link>
 
